@@ -305,7 +305,7 @@ footer p + p { margin-top: 6px; font-size: 12px; }
   const works = TOC.filter((e) => e.l === 1);
 
   function currentWork(num) {
-    let hit = works[0];
+    let hit = null;
     for (const w of works) if (w.p <= num) hit = w;
     return hit;
   }
@@ -461,7 +461,7 @@ footer p + p { margin-top: 6px; font-size: 12px; }
     localStorage.setItem(STORE_KEY, num);
     markToc(num);
     const work = currentWork(num);
-    document.title = work.t.replace(/^\d+\.\s*/, '') + ' · 马克思主义经典著作选读';
+    document.title = (work ? work.t.replace(/^\d+\.\s*/, '') + ' · ' : '') + '马克思主义经典著作选读';
     if (history.replaceState) history.replaceState(null, '', '#p=' + num);
   }
 
