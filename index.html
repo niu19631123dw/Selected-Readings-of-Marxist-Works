@@ -61,6 +61,9 @@ a:hover { text-decoration: underline; }
 .hero .actions {
   display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
 }
+.hero .more {
+  margin-top: 22px; font-size: 13px; color: var(--muted);
+}
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 12px 26px; border-radius: 8px; font-size: 14px; font-weight: 500;
@@ -218,6 +221,10 @@ footer p + p { margin-top: 6px; font-size: 12px; }
     <a class="btn btn-ghost" href="book.pdf" download>⬇ 下载 PDF</a>
     <a class="btn btn-ghost" href="马克思主义经典著作选读.docx" download>⬇ 下载 DOCX</a>
   </div>
+  <p class="more">
+    另一册《补充著作选》——卢森堡、葛兰西、阿尔都塞、切·格瓦拉——还在编，
+    <a href="supplementary.html">入口先留着</a>。
+  </p>
 </section>
 
 <div class="wrap" id="reader">
@@ -289,7 +296,11 @@ footer p + p { margin-top: 6px; font-size: 12px; }
 
   const PDF_URL = 'book.pdf';
   const STORE_KEY = 'srm-page';
-  const TOC = [{"n":1,"l":1,"t":"马克思、恩格斯：《共产党宣言》","p":4},{"l":2,"t":"一资产者和无产者","p":4},{"l":2,"t":"二无产者和共产党人","p":14},{"l":2,"t":"三社会主义的和共产主义的文献","p":21},{"l":2,"t":"四共产党人对各种反对党派的态度","p":29},{"n":2,"l":1,"t":"马克思：《关于费尔巴哈的提纲》","p":31},{"n":3,"l":1,"t":"毛泽东：《实践论》","p":34},{"n":4,"l":1,"t":"毛泽东：《矛盾论》","p":46},{"l":2,"t":"一两种宇宙观","p":46},{"l":2,"t":"二矛盾的普遍性","p":49},{"l":2,"t":"三矛盾的特殊性","p":52},{"l":2,"t":"四主要的矛盾和主要的矛盾方面","p":61},{"l":2,"t":"五矛盾诸方面的同一性和斗争性","p":66},{"l":2,"t":"六对抗在矛盾中的地位","p":72},{"l":2,"t":"七结论","p":73},{"n":5,"l":1,"t":"马克思、恩格斯：《德意志意识形态》（节选）第一卷第一章","p":75},{"l":2,"t":"一般意识形态，德意志意识形态","p":75},{"l":2,"t":"B. 意识形态的现实基础","p":102},{"l":2,"t":"C. 共产主义 — 交往形式本身的生产","p":119},{"n":6,"l":1,"t":"马克思：《〈政治经济学批判〉序言》","p":126},{"n":7,"l":1,"t":"马克思：《资本论》第一卷（节选）","p":130},{"l":2,"t":"1867年第一版序言","p":130},{"l":2,"t":"第一篇商品和货币","p":134},{"l":2,"t":"第二篇货币转化为资本","p":173},{"l":2,"t":"第六篇工资（第十七章劳动力的价值或价格转化为工资）","p":181},{"l":2,"t":"第七篇资本的积累过程","p":184},{"l":2,"t":"1872年第二版跋","p":215},{"n":8,"l":1,"t":"恩格斯：《社会主义从空想到科学的发展》","p":224},{"l":2,"t":"一","p":224},{"l":2,"t":"二","p":234},{"l":2,"t":"三","p":240},{"n":9,"l":1,"t":"马克思：《哥达纲领批判》","p":256},{"l":2,"t":"马克思哥达纲领批判给威廉 · 白拉克的信","p":256},{"l":2,"t":"对德国工人党纲领的几点意见","p":257},{"n":10,"l":1,"t":"马克思：《法兰西内战》（含恩格斯导言）","p":275},{"l":2,"t":"恩格斯写的1891年单行本导言","p":275},{"l":2,"t":"一","p":285},{"l":2,"t":"二","p":293},{"l":2,"t":"三","p":300},{"l":2,"t":"四","p":312},{"l":2,"t":"附录","p":324},{"n":11,"l":1,"t":"列宁：《怎么办？》（节选）（第二章）","p":328},{"l":2,"t":"（一）自发高潮的开始","p":328},{"l":2,"t":"（二）对自发性的崇拜。《工人思想报》","p":331},{"l":2,"t":"（三）“ 自我解放社”和《工人事业》","p":338},{"n":12,"l":1,"t":"列宁：《帝国主义是资本主义的最高阶段》（节选）","p":346},{"l":2,"t":"序言","p":346},{"l":2,"t":"法文版和德文版序言","p":347},{"l":2,"t":"七帝国主义是资本主义的特殊阶段","p":351},{"n":13,"l":1,"t":"列宁：《共产主义运动中的“左派”幼稚病》（节选）","p":360},{"l":2,"t":"二","p":360},{"l":2,"t":"十几点结论","p":362},{"n":14,"l":1,"t":"毛泽东：《中国社会各阶级的分析》","p":375},{"n":15,"l":1,"t":"毛泽东：《星星之火，可以燎原》","p":380},{"n":16,"l":1,"t":"毛泽东：《新民主主义论》","p":388},{"n":17,"l":1,"t":"列宁：《论我国革命》","p":424},{"l":2,"t":"一","p":424},{"l":2,"t":"二","p":426},{"n":18,"l":1,"t":"列宁：《宁肯少些，但要好些》","p":427},{"n":19,"l":1,"t":"毛泽东：《论人民民主专政》","p":440},{"n":20,"l":1,"t":"毛泽东：《关于正确处理人民内部矛盾的问题》","p":451}];
+
+  // 目录和页码全部来自 PDF 自带的书签，不在页面里写死。
+  // 换一本 PDF（重新导出、页码变了），目录自己跟着变。
+  let TOC = [];
+  let works = [];
 
   pdfjsLib.GlobalWorkerOptions.workerSrc =
     'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
@@ -302,7 +313,33 @@ footer p + p { margin-top: 6px; font-size: 12px; }
   };
 
   // ---- 目录 ----
-  const works = TOC.filter((e) => e.l === 1);
+  function destPage(pdf, dest) {
+    return Promise.resolve()
+      .then(() => (typeof dest === 'string' ? pdf.getDestination(dest) : dest))
+      .then((d) => {
+        if (!Array.isArray(d) || !d.length || d[0] == null) return null;
+        return pdf.getPageIndex(d[0]).then((i) => i + 1);
+      })
+      .catch(() => null);
+  }
+
+  async function loadToc(pdf) {
+    let outline = [];
+    try { outline = (await pdf.getOutline()) || []; } catch (e) { outline = []; }
+    const out = [];
+    async function walk(items, level) {
+      for (const it of items) {
+        if (level > 2) continue;
+        const p = await destPage(pdf, it.dest);
+        const title = (it.title || '').replace(/\s+/g, ' ').trim();
+        if (p && title) out.push({ l: level, t: title, p });
+        if (it.items && it.items.length) await walk(it.items, level + 1);
+      }
+    }
+    await walk(outline, 1);
+    TOC = out;
+    works = TOC.filter((e) => e.l === 1);
+  }
 
   function currentWork(num) {
     let hit = null;
@@ -312,17 +349,19 @@ footer p + p { margin-top: 6px; font-size: 12px; }
 
   function buildToc() {
     const frag = document.createDocumentFragment();
+    let n = 0;
     TOC.forEach((e, idx) => {
       const row = document.createElement('div');
       row.className = 'toc-item' + (e.l === 2 ? ' lv2' : '');
       row.dataset.idx = idx;
       row.dataset.page = e.p;
+      if (e.l === 1) n += 1;
       const num = document.createElement('span');
       num.className = 'num';
-      num.textContent = e.l === 1 ? e.n : '';
+      num.textContent = e.l === 1 ? n : '';
       const name = document.createElement('span');
       name.className = 'name';
-      name.textContent = e.t;
+      name.textContent = e.l === 1 ? e.t.replace(/^\d+[.、]\s*/, '') : e.t;
       const pno = document.createElement('span');
       pno.className = 'pno';
       pno.textContent = e.p;
@@ -382,22 +421,29 @@ footer p + p { margin-top: 6px; font-size: 12px; }
     }
   };
 
-  task.promise.then((pdf) => {
+  task.promise.then(async (pdf) => {
     state.doc = pdf;
     state.total = pdf.numPages;
     $('total').textContent = state.total;
+    $('pageInput').max = state.total;
 
-    const fromHash = parseInt((location.hash.match(/p=(\d+)/) || [])[1], 10);
+    await loadToc(pdf);
+    buildToc();
+    if (!TOC.length) $('tocBtn').style.display = 'none';
+
+    // #w=7 定位到第七篇（页码由 PDF 书签算出来），#p=224 直接定位页码
+    const mW = location.hash.match(/w=(\d+)/);
+    const mP = location.hash.match(/p=(\d+)/);
     const saved = parseInt(localStorage.getItem(STORE_KEY) || '1', 10);
-    state.page = Math.min(Math.max(fromHash || saved, 1), state.total);
+    const wHit = mW ? works[parseInt(mW[1], 10) - 1] : null;
+    const start = mP ? parseInt(mP[1], 10) : (wHit ? wHit.p : saved);
+    state.page = Math.min(Math.max(start, 1), state.total);
 
     $('progress').style.display = 'none';
     $('loading').style.display = 'none';
     $('scroll').style.display = 'block';
     $('controls').classList.add('on');
 
-    buildToc();
-    $('pageInput').max = state.total;
     syncMeta(state.page);
     fitToWidth(true);
   }).catch((err) => {
