@@ -2,8 +2,6 @@
 
 马克思、恩格斯、列宁、毛泽东的二十篇文本，三十七万字。从《共产党宣言》到《关于正确处理人民内部矛盾的问题》。有五篇是节选，篇名里标了。
 
-这是正编。还有一册[补编](https://niu19631123dw.github.io/Selected-Readings-of-Marxist-Works/supplementary.html)，收卢森堡、葛兰西、阿尔都塞、切·格瓦拉，还没开编，入口先留着。
-
 ## 在线阅读
 
 **[打开阅读器 →](https://niu19631123dw.github.io/Selected-Readings-of-Marxist-Works/)**
@@ -37,17 +35,11 @@
 | 19 | [毛泽东：《论人民民主专政》](https://niu19631123dw.github.io/Selected-Readings-of-Marxist-Works/#w=19) |
 | 20 | [毛泽东：《关于正确处理人民内部矛盾的问题》](https://niu19631123dw.github.io/Selected-Readings-of-Marxist-Works/#w=20) |
 
-## 两册
-
-- **正编**：上面这二十篇，已经上线。
-- **补编**：卢森堡、葛兰西、阿尔都塞、切·格瓦拉。稿子编好了再接进来，页面结构跟正编一样。
-
 ## 文件
 
 - [book.pdf](book.pdf) —— A4，由 docx 导出，网页版读的就是这一份
 - [马克思主义经典著作选读.docx](马克思主义经典著作选读.docx) —— 排版源文件，改字、改版从这里改
-- [index.html](index.html) —— 正编的阅读器，纯静态，pdf.js 渲染
-- [supplementary.html](supplementary.html) —— 补编的入口（占位）
+- [index.html](index.html) —— 在线阅读器，纯静态，pdf.js 渲染
 
 目录和页码全部来自 PDF 自带的标题书签，页面里没有写死的篇目表。重新导出 PDF 时保留书签（Word 的「创建书签」默认就勾着），网页上的目录和跳转自己会跟着变，不用改代码。
 
