@@ -18,7 +18,7 @@
 | 2 | [马克思：《关于费尔巴哈的提纲》](https://niu19631123dw.github.io/Selected-Readings-of-Marxist-Works/#w=2) |
 | 3 | [毛泽东：《实践论》](https://niu19631123dw.github.io/Selected-Readings-of-Marxist-Works/#w=3) |
 | 4 | [毛泽东：《矛盾论》](https://niu19631123dw.github.io/Selected-Readings-of-Marxist-Works/#w=4) |
-| 5 | [马克思、恩格斯：《德意志意识形态》（第一卷第一章节选）](https://niu19631123dw.github.io/Selected-Readings-of-Marxist-Works/#w=5) |
+| 5 | [马克思、恩格斯：《德意志意识形态》（节选第一卷第一章）](https://niu19631123dw.github.io/Selected-Readings-of-Marxist-Works/#w=5) |
 | 6 | [马克思：《〈政治经济学批判〉序言》](https://niu19631123dw.github.io/Selected-Readings-of-Marxist-Works/#w=6) |
 | 7 | [马克思：《资本论》（第一卷节选）](https://niu19631123dw.github.io/Selected-Readings-of-Marxist-Works/#w=7) |
 | 8 | [恩格斯：《社会主义从空想到科学的发展》](https://niu19631123dw.github.io/Selected-Readings-of-Marxist-Works/#w=8) |
